@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36" version="29.3.8">
+  <diagram name="Page-1" id="7Ti_Sa_WZRE8KgndMVKe">
+    <mxGraphModel dx="2495" dy="2159" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="yzB5j1D2YNlr02yGlNvW-24" edge="1" parent="1" source="yzB5j1D2YNlr02yGlNvW-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.75;exitY=1;exitDx=0;exitDy=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="930" y="280" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="yzB5j1D2YNlr02yGlNvW-2" parent="1" style="shape=rect;fillColor=#EE5396;aspect=fixed;resizable=0;labelPosition=center;verticalLabelPosition=bottom;align=center;verticalAlign=top;strokeColor=none;fontSize=14;" value="GitLab" vertex="1">
+          <mxGeometry height="48" width="48" x="90" y="450" as="geometry" />
+        </mxCell>
+        <mxCell id="yzB5j1D2YNlr02yGlNvW-3" parent="yzB5j1D2YNlr02yGlNvW-2" style="fillColor=#ffffff;strokeColor=none;dashed=0;outlineConnect=0;html=1;labelPosition=center;verticalLabelPosition=bottom;verticalAlign=top;part=1;movable=0;resizable=0;rotatable=0;shape=mxgraph.ibm_cloud.logo--gitlab" value="" vertex="1">
+          <mxGeometry height="24" relative="1" width="24" as="geometry">
+            <mxPoint x="12" y="12" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="yzB5j1D2YNlr02yGlNvW-4" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;br&gt;Option 1: Manual Intervention&lt;div&gt;&lt;br&gt;- Everyone edits on a branch.&lt;div&gt;-&amp;nbsp;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;Pull Requests run checks (HTML lint, spell, unit tests).&lt;/span&gt;&lt;/div&gt;&lt;div&gt;- Resolve conflict at merge time into master. This enforces data is linearized and minimize the impact of loosing relevant data&amp;nbsp;&lt;br&gt;&lt;br&gt;Option 2 : No manual intervention&lt;/div&gt;&lt;div&gt;&amp;nbsp;If we do not want manual intervention with manual fixing conflicts and we allow developers to manually push on master we can use either a simple approach like Last Write Wins (but we may loose some data&amp;nbsp;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;) or maybe on push have a process that consolidates the docs with CRDTs to fix conflicts. When there is a push on master we trigger a container that does the merging and&amp;nbsp;&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="230" width="470" x="-80" y="530" as="geometry" />
+        </mxCell>
+        <mxCell id="yzB5j1D2YNlr02yGlNvW-15" edge="1" parent="1" source="yzB5j1D2YNlr02yGlNvW-7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.25;exitDx=0;exitDy=0;" target="yzB5j1D2YNlr02yGlNvW-14">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="yzB5j1D2YNlr02yGlNvW-7" parent="1" style="image;aspect=fixed;perimeter=ellipsePerimeter;html=1;align=center;fontSize=12;verticalAlign=top;fontColor=#364149;shadow=0;dashed=0;image=img/lib/cumulus/rack_bare_metal.svg;" value="" vertex="1">
+          <mxGeometry height="100" width="84.21" x="341" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="yzB5j1D2YNlr02yGlNvW-8" edge="1" parent="1" source="yzB5j1D2YNlr02yGlNvW-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.012;entryY=0.4;entryDx=0;entryDy=0;entryPerimeter=0;" target="yzB5j1D2YNlr02yGlNvW-7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="yzB5j1D2YNlr02yGlNvW-9" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" value="&lt;br&gt;Step 1:&lt;div&gt;- new commit created on master merge ,&amp;nbsp;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;&quot;abc123&quot;&lt;/span&gt;&lt;div&gt;- CI process curates the files and pushes them to a commit specific folder in EFS&lt;br&gt;&lt;br&gt;&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="120" width="460" x="270" y="360" as="geometry" />
+        </mxCell>
+        <mxCell id="yzB5j1D2YNlr02yGlNvW-11" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;div style=&quot;text-align: left;&quot;&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;Curated files pushed to EFS to /docs/{commit_sha}/&lt;/span&gt;&lt;/div&gt;&lt;div style=&quot;text-align: left;&quot;&gt;&lt;br&gt;&lt;/div&gt;&lt;div style=&quot;text-align: left;&quot;&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;In each COMMIT_SHA Folder we also push a manifest.json with upload date + corresponding commit&amp;nbsp; + integrity/checksums checks for the files&lt;br&gt;&lt;br&gt;Manifest is pushed at the end , after all the files have been pushed&lt;/span&gt;&lt;/div&gt;&lt;br&gt;&lt;div style=&quot;text-align: left;&quot;&gt;{&lt;/div&gt;&lt;div style=&quot;text-align: left;&quot;&gt;&amp;nbsp; &quot;commit_sha&quot;: &quot;abc123&quot;,&lt;/div&gt;&lt;div style=&quot;text-align: left;&quot;&gt;&amp;nbsp; &quot;generated_at&quot;: &quot;2026-02-11T10:00:00Z&quot;,&lt;/div&gt;&lt;div style=&quot;text-align: left;&quot;&gt;&amp;nbsp; &quot;files&quot;: [&lt;/div&gt;&lt;div style=&quot;text-align: left;&quot;&gt;&amp;nbsp; &amp;nbsp; {&quot;path&quot;:&quot;k8s/rbac.html&quot;,&quot;sha256&quot;:&quot;...&quot;},&lt;/div&gt;&lt;div style=&quot;text-align: left;&quot;&gt;&amp;nbsp; &amp;nbsp; {&quot;path&quot;:&quot;K8S/control_plane.html&quot;,&quot;sha256&quot;:&quot;...&quot;}&lt;/div&gt;&lt;div style=&quot;text-align: left;&quot;&gt;&amp;nbsp; ]&lt;/div&gt;&lt;div style=&quot;text-align: left;&quot;&gt;}&lt;br&gt;&lt;br&gt;On the root of the EFS we have a file CURRENT.TXT which keeps track of the current commit which holds the current version of data being indexed&lt;br&gt;&lt;br&gt;&amp;nbsp;Offload to S3 and apply object Archival policies and only keep say the last 10-20&lt;/div&gt;&lt;div style=&quot;text-align: left;&quot;&gt;&amp;nbsp;revisions&lt;br&gt;&amp;nbsp;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="220" width="470" x="160" y="-80" as="geometry" />
+        </mxCell>
+        <mxCell id="yzB5j1D2YNlr02yGlNvW-38" edge="1" parent="1" source="yzB5j1D2YNlr02yGlNvW-12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;exitPerimeter=0;" target="yzB5j1D2YNlr02yGlNvW-37">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="929.7647058823532" y="-260.0000000000002" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="yzB5j1D2YNlr02yGlNvW-12" parent="1" style="outlineConnect=0;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;shape=mxgraph.aws3.lambda_function;fillColor=#F58534;gradientColor=none;" value="" vertex="1">
+          <mxGeometry height="72" width="69" x="895.5" y="-80" as="geometry" />
+        </mxCell>
+        <mxCell id="yzB5j1D2YNlr02yGlNvW-14" parent="1" style="sketch=0;outlineConnect=0;fontColor=#232F3E;gradientColor=none;strokeColor=#ffffff;fillColor=#232F3E;dashed=0;verticalLabelPosition=middle;verticalAlign=bottom;align=center;html=1;whiteSpace=wrap;fontSize=10;fontStyle=1;spacing=3;shape=mxgraph.aws4.productIcon;prIcon=mxgraph.aws4.s3;" value="Amazon S3" vertex="1">
+          <mxGeometry height="100" width="80" x="-70" y="-160" as="geometry" />
+        </mxCell>
+        <mxCell id="yzB5j1D2YNlr02yGlNvW-23" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;entryPerimeter=0;" target="yzB5j1D2YNlr02yGlNvW-12">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="930" y="180" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="yzB5j1D2YNlr02yGlNvW-29" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Step 2:&lt;div&gt;Step 1 is COMPLETED, push an event with the latest commit&lt;/div&gt;" vertex="1">
+          <mxGeometry height="90" width="340" x="940" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="yzB5j1D2YNlr02yGlNvW-31" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Indexer&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="835.5" y="-59" as="geometry" />
+        </mxCell>
+        <mxCell id="yzB5j1D2YNlr02yGlNvW-32" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" value="Checks the manifest.json from EFS for the commit and the commit present in CURRENT.TXT in the root of the EFS&lt;br&gt;&lt;br&gt;It then fetches the manifest.json of the commit that is in the&amp;nbsp; CURRENT.TXT and compares the two manifests to check only the files with SHAs different. With that we now can now generate the embeddings only on the files changed.&lt;br&gt;&lt;br&gt;Splits text into chunks of 1024 words&lt;br&gt;Generate the embeddings and insert those into the DB" vertex="1">
+          <mxGeometry height="160" width="380" x="970" y="-110" as="geometry" />
+        </mxCell>
+        <mxCell id="yzB5j1D2YNlr02yGlNvW-33" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="EFS" vertex="1">
+          <mxGeometry height="30" width="60" x="353.1" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="yzB5j1D2YNlr02yGlNvW-44" edge="1" parent="1" source="yzB5j1D2YNlr02yGlNvW-37" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="yzB5j1D2YNlr02yGlNvW-43">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="yzB5j1D2YNlr02yGlNvW-37" parent="1" style="sketch=0;outlineConnect=0;fontColor=#232F3E;gradientColor=none;strokeColor=#ffffff;fillColor=#232F3E;dashed=0;verticalLabelPosition=middle;verticalAlign=bottom;align=center;html=1;whiteSpace=wrap;fontSize=10;fontStyle=1;spacing=3;shape=mxgraph.aws4.productIcon;prIcon=mxgraph.aws4.rds;" value="Amazon RDS" vertex="1">
+          <mxGeometry height="100" width="80" x="890" y="-485" as="geometry" />
+        </mxCell>
+        <mxCell id="yzB5j1D2YNlr02yGlNvW-39" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="POSTGRES with pgvector extension&lt;br&gt;&lt;br&gt;+ Read Replicas" vertex="1">
+          <mxGeometry height="30" width="240" x="960" y="-460" as="geometry" />
+        </mxCell>
+        <mxCell id="yzB5j1D2YNlr02yGlNvW-40" edge="1" parent="1" source="yzB5j1D2YNlr02yGlNvW-39" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="yzB5j1D2YNlr02yGlNvW-39">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="yzB5j1D2YNlr02yGlNvW-41" parent="1" style="text;whiteSpace=wrap;html=1;" value="SQS FIFO" vertex="1">
+          <mxGeometry height="40" width="90" x="990" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="yzB5j1D2YNlr02yGlNvW-42" parent="1" style="sketch=0;outlineConnect=0;fontColor=#232F3E;gradientColor=none;strokeColor=#ffffff;fillColor=#232F3E;dashed=0;verticalLabelPosition=middle;verticalAlign=bottom;align=center;html=1;whiteSpace=wrap;fontSize=10;fontStyle=1;spacing=3;shape=mxgraph.aws4.productIcon;prIcon=mxgraph.aws4.sqs;" value="Amazon SQS" vertex="1">
+          <mxGeometry height="100" width="80" x="895.5" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="yzB5j1D2YNlr02yGlNvW-43" parent="1" style="sketch=0;outlineConnect=0;fontColor=#232F3E;gradientColor=none;strokeColor=#232F3E;fillColor=#ffffff;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.snapshot;" value="Snapshot" vertex="1">
+          <mxGeometry height="60" width="60" x="900" y="-740" as="geometry" />
+        </mxCell>
+        <mxCell id="yzB5j1D2YNlr02yGlNvW-45" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Create Snapshots for Point in Time Recovery&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="30" width="190" x="950" y="-725" as="geometry" />
+        </mxCell>
+        <mxCell id="yzB5j1D2YNlr02yGlNvW-47" parent="1" style="html=1;verticalLabelPosition=bottom;align=center;labelBackgroundColor=#ffffff;verticalAlign=top;strokeWidth=2;strokeColor=#0080F0;shadow=0;dashed=0;shape=mxgraph.ios7.icons.user;" value="" vertex="1">
+          <mxGeometry height="50" width="49" x="70" y="-460" as="geometry" />
+        </mxCell>
+        <mxCell id="yzB5j1D2YNlr02yGlNvW-51" parent="1" style="image;aspect=fixed;html=1;points=[];align=center;fontSize=12;image=img/lib/azure2/general/Browser.svg;" value="" vertex="1">
+          <mxGeometry height="52" width="65" x="310" y="-461" as="geometry" />
+        </mxCell>
+        <mxCell id="yzB5j1D2YNlr02yGlNvW-52" edge="1" parent="1" source="yzB5j1D2YNlr02yGlNvW-47" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" target="yzB5j1D2YNlr02yGlNvW-51">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="yzB5j1D2YNlr02yGlNvW-53" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Browser&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="315" y="-400" as="geometry" />
+        </mxCell>
+        <mxCell id="yzB5j1D2YNlr02yGlNvW-63" edge="1" parent="1" source="yzB5j1D2YNlr02yGlNvW-54" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="yzB5j1D2YNlr02yGlNvW-37">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="yzB5j1D2YNlr02yGlNvW-65" edge="1" parent="1" source="yzB5j1D2YNlr02yGlNvW-54" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="yzB5j1D2YNlr02yGlNvW-64">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="yzB5j1D2YNlr02yGlNvW-70" edge="1" parent="1" source="yzB5j1D2YNlr02yGlNvW-54" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0;exitDx=0;exitDy=0;exitPerimeter=0;" target="yzB5j1D2YNlr02yGlNvW-68">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="yzB5j1D2YNlr02yGlNvW-54" parent="1" style="sketch=0;points=[[0,0,0],[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0,0],[0,1,0],[0.25,1,0],[0.5,1,0],[0.75,1,0],[1,1,0],[0,0.25,0],[0,0.5,0],[0,0.75,0],[1,0.25,0],[1,0.5,0],[1,0.75,0]];outlineConnect=0;fontColor=#232F3E;fillColor=#ED7100;strokeColor=#ffffff;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.ecs;" value="" vertex="1">
+          <mxGeometry height="68" width="68" x="540" y="-469" as="geometry" />
+        </mxCell>
+        <mxCell id="yzB5j1D2YNlr02yGlNvW-55" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="ECS / EKS / EC2&lt;br&gt;Querier Process&lt;br&gt;&lt;br&gt;Advantage: Scaled Independently from Indexer process , &lt;br&gt;Optimize for Reads&lt;br&gt;Can deploy on multiple regions for DR" vertex="1">
+          <mxGeometry height="70" width="371.5" x="399.25" y="-390" as="geometry" />
+        </mxCell>
+        <mxCell id="yzB5j1D2YNlr02yGlNvW-56" edge="1" parent="1" source="yzB5j1D2YNlr02yGlNvW-51" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" target="yzB5j1D2YNlr02yGlNvW-54">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="yzB5j1D2YNlr02yGlNvW-64" parent="1" style="image;sketch=0;aspect=fixed;html=1;points=[];align=center;fontSize=12;image=img/lib/mscae/Cache_Redis_Product.svg;" value="" vertex="1">
+          <mxGeometry height="42" width="50" x="549" y="-670" as="geometry" />
+        </mxCell>
+        <mxCell id="yzB5j1D2YNlr02yGlNvW-66" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Optimze for frequent reads: say someone publishes a new tech design for a new feature and a lot of people will access it initially" vertex="1">
+          <mxGeometry height="110" width="230" x="470" y="-780" as="geometry" />
+        </mxCell>
+        <mxCell id="yzB5j1D2YNlr02yGlNvW-68" parent="1" style="sketch=0;outlineConnect=0;fontColor=#232F3E;gradientColor=none;strokeColor=#ffffff;fillColor=#232F3E;dashed=0;verticalLabelPosition=middle;verticalAlign=bottom;align=center;html=1;whiteSpace=wrap;fontSize=10;fontStyle=1;spacing=3;shape=mxgraph.aws4.productIcon;prIcon=mxgraph.aws4.cloudfront;" value="Amazon Cloudfront" vertex="1">
+          <mxGeometry height="110" width="80" x="220" y="-620" as="geometry" />
+        </mxCell>
+        <mxCell id="yzB5j1D2YNlr02yGlNvW-71" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="If company employees are globally distributed" vertex="1">
+          <mxGeometry height="40" width="140" x="190" y="-670" as="geometry" />
+        </mxCell>
+        <mxCell id="yzB5j1D2YNlr02yGlNvW-73" edge="1" parent="1" source="yzB5j1D2YNlr02yGlNvW-72" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="yzB5j1D2YNlr02yGlNvW-68">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="210" y="-591" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="yzB5j1D2YNlr02yGlNvW-72" parent="1" style="sketch=0;points=[[0,0,0],[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0,0],[0,1,0],[0.25,1,0],[0.5,1,0],[0.75,1,0],[1,1,0],[0,0.25,0],[0,0.5,0],[0,0.75,0],[1,0.25,0],[1,0.5,0],[1,0.75,0]];outlineConnect=0;fontColor=#232F3E;fillColor=#DD344C;strokeColor=#ffffff;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.waf;" value="" vertex="1">
+          <mxGeometry height="78" width="78" x="41" y="-604" as="geometry" />
+        </mxCell>
+        <mxCell id="yzB5j1D2YNlr02yGlNvW-74" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Allowlist only VPN/Office ranges" vertex="1">
+          <mxGeometry height="30" width="130" x="15" y="-640" as="geometry" />
+        </mxCell>
+        <mxCell id="yzB5j1D2YNlr02yGlNvW-75" edge="1" parent="1" source="yzB5j1D2YNlr02yGlNvW-74" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="yzB5j1D2YNlr02yGlNvW-74">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
